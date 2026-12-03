@@ -1,0 +1,280 @@
+============================================================ 
+ DGIWG exe build log - 2026-11-23 12:43:49.27                          
+============================================================ 
+[1/6] Activating "dgiwg" environment ... 
+Python 3.11.16
+[2/6] Checking PyInstaller is installed ... 
+6.22.2
+  OK - PyInstaller ready. 
+[3/6] Checking required source files are present ... 
+  OK - all required files present. 
+[4/6] Cleaning previous build\ and dist\ output ... 
+[5/6] Running PyInstaller ... 
+586 INFO: PyInstaller: 6.22.2, contrib hooks: 2026.7
+586 INFO: Python: 3.11.16 (conda)
+602 INFO: Platform: Windows-10-10.0.26300-SP0
+602 INFO: Python environment: C:\ProgramData\anaconda3\envs\dgiwg
+602 INFO: Removing temporary files and cleaning cache in C:\Users\Son\AppData\Local\pyinstaller
+3480 INFO: Module search paths (PYTHONPATH):
+['C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Scripts\\pyinstaller.exe',
+ 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\python311.zip',
+ 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\DLLs',
+ 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib',
+ 'C:\\ProgramData\\anaconda3\\envs\\dgiwg',
+ 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages',
+ 'C:\\Users\\Son\\Documents\\DGIWG\\DGIWG_GeoPackage_Validator_v1.72']
+3958 INFO: Appending 'binaries' from .spec
+3959 INFO: Appending 'datas' from .spec
+3979 INFO: checking Analysis
+3979 INFO: Building Analysis because Analysis-00.toc is non existent
+3979 INFO: Looking for Python shared library...
+3979 INFO: Using Python shared library: C:\ProgramData\anaconda3\envs\dgiwg\python311.dll
+3979 INFO: Running Analysis Analysis-00.toc
+3979 INFO: Target bytecode optimization level: 0
+3979 INFO: Initializing module dependency graph...
+3987 INFO: Initializing module graph hook caches...
+4031 INFO: Analyzing modules for base_library.zip ...
+5385 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+5504 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+7053 INFO: Processing standard module hook 'hook-math.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+7647 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+9687 INFO: Caching module dependency graph...
+9735 INFO: Analyzing C:\Users\Son\Documents\DGIWG\DGIWG_GeoPackage_Validator_v1.72\DGIWG_Validator_v1_72.py
+9862 INFO: Processing standard module hook 'hook-sqlite3.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+10795 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+10846 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+10846 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+10846 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+11349 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+11372 INFO: Processing standard module hook 'hook-lxml.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+11788 INFO: Processing standard module hook 'hook-lxml.etree.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+12216 INFO: Processing standard module hook 'hook-pyproj.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+12267 WARNING: Datas for pyproj not found at:
+C:\ProgramData\anaconda3\envs\dgiwg\Library\share\proj
+12292 INFO: Processing standard module hook 'hook-certifi.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+12359 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+12579 INFO: Processing standard module hook 'hook-shapely.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+12625 INFO: Processing standard module hook 'hook-numpy.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+13283 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+13288 INFO: SetuptoolsInfo: initializing cached setuptools info...
+14723 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+14985 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+15651 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+16694 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+17422 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+19387 INFO: Processing standard module hook 'hook-PIL.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+19520 INFO: Processing standard module hook 'hook-PIL.Image.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+20159 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+20510 INFO: Analyzing hidden import 'pyproj.__main__'
+20526 INFO: Analyzing hidden import 'shapely._geos'
+20526 INFO: Analyzing hidden import 'shapely.algorithms.polylabel'
+20526 INFO: Analyzing hidden import 'shapely.conftest'
+20526 INFO: Analyzing hidden import 'shapely.geos'
+20526 INFO: Analyzing hidden import 'shapely.ops'
+20558 INFO: Analyzing hidden import 'shapely.plotting'
+20558 INFO: Analyzing hidden import 'shapely.speedups'
+20558 INFO: Analyzing hidden import 'shapely.testing'
+20577 INFO: Analyzing hidden import 'shapely.tests'
+20579 INFO: Analyzing hidden import 'shapely.tests.common'
+20589 INFO: Analyzing hidden import 'shapely.tests.geometry'
+20589 INFO: Analyzing hidden import 'shapely.tests.geometry.test_collection'
+20589 INFO: Analyzing hidden import 'shapely.tests.geometry.test_coords'
+20605 INFO: Analyzing hidden import 'shapely.tests.geometry.test_decimal'
+20605 INFO: Analyzing hidden import 'shapely.tests.geometry.test_emptiness'
+20605 INFO: Analyzing hidden import 'shapely.tests.geometry.test_equality'
+20635 INFO: Analyzing hidden import 'shapely.tests.geometry.test_format'
+20645 INFO: Analyzing hidden import 'shapely.tests.geometry.test_geometry_base'
+20653 INFO: Analyzing hidden import 'shapely.tests.geometry.test_hash'
+20653 INFO: Analyzing hidden import 'shapely.tests.geometry.test_linestring'
+20668 INFO: Analyzing hidden import 'shapely.tests.geometry.test_multi'
+20668 INFO: Analyzing hidden import 'shapely.tests.geometry.test_multilinestring'
+20684 INFO: Analyzing hidden import 'shapely.tests.geometry.test_multipoint'
+20684 INFO: Analyzing hidden import 'shapely.tests.geometry.test_multipolygon'
+20684 INFO: Analyzing hidden import 'shapely.tests.geometry.test_point'
+20700 INFO: Analyzing hidden import 'shapely.tests.geometry.test_polygon'
+20716 INFO: Analyzing hidden import 'shapely.tests.legacy'
+20716 INFO: Analyzing hidden import 'shapely.tests.legacy.conftest'
+20734 INFO: Analyzing hidden import 'shapely.tests.legacy.test_affinity'
+20734 INFO: Analyzing hidden import 'shapely.tests.legacy.test_box'
+20734 INFO: Analyzing hidden import 'shapely.tests.legacy.test_buffer'
+20748 INFO: Analyzing hidden import 'shapely.tests.legacy.test_cga'
+20748 INFO: Analyzing hidden import 'shapely.tests.legacy.test_clip_by_rect'
+20765 INFO: Analyzing hidden import 'shapely.tests.legacy.test_create_inconsistent_dimensionality'
+20765 INFO: Analyzing hidden import 'shapely.tests.legacy.test_delaunay'
+20780 INFO: Analyzing hidden import 'shapely.tests.legacy.test_empty_polygons'
+20780 INFO: Analyzing hidden import 'shapely.tests.legacy.test_equality'
+20780 INFO: Analyzing hidden import 'shapely.tests.legacy.test_geointerface'
+20780 INFO: Analyzing hidden import 'shapely.tests.legacy.test_invalid_geometries'
+20780 INFO: Analyzing hidden import 'shapely.tests.legacy.test_linear_referencing'
+20796 INFO: Analyzing hidden import 'shapely.tests.legacy.test_linemerge'
+20796 INFO: Analyzing hidden import 'shapely.tests.legacy.test_locale'
+20796 INFO: Analyzing hidden import 'shapely.tests.legacy.test_make_valid'
+20796 INFO: Analyzing hidden import 'shapely.tests.legacy.test_mapping'
+20796 INFO: Analyzing hidden import 'shapely.tests.legacy.test_minimum_clearance'
+20812 INFO: Analyzing hidden import 'shapely.tests.legacy.test_ndarrays'
+20813 INFO: Analyzing hidden import 'shapely.tests.legacy.test_nearest'
+20813 INFO: Analyzing hidden import 'shapely.tests.legacy.test_operations'
+20813 INFO: Analyzing hidden import 'shapely.tests.legacy.test_operators'
+20827 INFO: Analyzing hidden import 'shapely.tests.legacy.test_orient'
+20827 INFO: Analyzing hidden import 'shapely.tests.legacy.test_parallel_offset'
+20827 INFO: Analyzing hidden import 'shapely.tests.legacy.test_persist'
+20843 INFO: Analyzing hidden import 'shapely.tests.legacy.test_pickle'
+20843 INFO: Analyzing hidden import 'shapely.tests.legacy.test_polygonize'
+20843 INFO: Analyzing hidden import 'shapely.tests.legacy.test_polylabel'
+20843 INFO: Analyzing hidden import 'shapely.tests.legacy.test_predicates'
+20859 INFO: Analyzing hidden import 'shapely.tests.legacy.test_prepared'
+20859 INFO: Analyzing hidden import 'shapely.tests.legacy.test_products_z'
+20859 INFO: Analyzing hidden import 'shapely.tests.legacy.test_shape'
+20859 INFO: Analyzing hidden import 'shapely.tests.legacy.test_shared_paths'
+20878 INFO: Analyzing hidden import 'shapely.tests.legacy.test_singularity'
+20880 INFO: Analyzing hidden import 'shapely.tests.legacy.test_snap'
+20880 INFO: Analyzing hidden import 'shapely.tests.legacy.test_split'
+20896 INFO: Analyzing hidden import 'shapely.tests.legacy.test_substring'
+20906 INFO: Analyzing hidden import 'shapely.tests.legacy.test_svg'
+20922 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+21134 INFO: Analyzing hidden import 'shapely.tests.legacy.test_transform'
+21148 INFO: Analyzing hidden import 'shapely.tests.legacy.test_union'
+21149 INFO: Analyzing hidden import 'shapely.tests.legacy.test_validation'
+21149 INFO: Analyzing hidden import 'shapely.tests.legacy.test_vectorized'
+21171 INFO: Analyzing hidden import 'shapely.tests.legacy.test_voronoi_diagram'
+21175 INFO: Analyzing hidden import 'shapely.tests.legacy.test_wkb'
+21191 INFO: Analyzing hidden import 'shapely.tests.legacy.test_wkt'
+21191 INFO: Analyzing hidden import 'shapely.tests.legacy.threading_test'
+21191 INFO: Analyzing hidden import 'shapely.tests.test_constructive'
+21254 INFO: Analyzing hidden import 'shapely.tests.test_coordinates'
+21270 INFO: Analyzing hidden import 'shapely.tests.test_coverage'
+21286 INFO: Analyzing hidden import 'shapely.tests.test_creation'
+21302 INFO: Analyzing hidden import 'shapely.tests.test_creation_indices'
+21334 INFO: Analyzing hidden import 'shapely.tests.test_decorators'
+21334 INFO: Analyzing hidden import 'shapely.tests.test_geometry'
+21366 INFO: Analyzing hidden import 'shapely.tests.test_io'
+21398 INFO: Analyzing hidden import 'shapely.tests.test_linear'
+21414 INFO: Analyzing hidden import 'shapely.tests.test_measurement'
+21432 INFO: Analyzing hidden import 'shapely.tests.test_misc'
+21580 INFO: Analyzing hidden import 'shapely.tests.test_plotting'
+21588 INFO: Analyzing hidden import 'shapely.tests.test_predicates'
+21604 INFO: Analyzing hidden import 'shapely.tests.test_ragged_array'
+21620 INFO: Analyzing hidden import 'shapely.tests.test_set_operations'
+21636 INFO: Analyzing hidden import 'shapely.tests.test_strtree'
+21760 INFO: Analyzing hidden import 'shapely.tests.test_testing'
+21767 INFO: Analyzing hidden import 'PIL.AvifImagePlugin'
+21780 INFO: Analyzing hidden import 'PIL.BdfFontFile'
+21815 INFO: Analyzing hidden import 'PIL.BlpImagePlugin'
+21834 INFO: Analyzing hidden import 'PIL.BufrStubImagePlugin'
+21838 INFO: Analyzing hidden import 'PIL.ContainerIO'
+21844 INFO: Analyzing hidden import 'PIL.CurImagePlugin'
+21849 INFO: Analyzing hidden import 'PIL.DcxImagePlugin'
+21863 INFO: Analyzing hidden import 'PIL.DdsImagePlugin'
+21870 INFO: Analyzing hidden import 'PIL.EpsImagePlugin'
+21901 INFO: Analyzing hidden import 'PIL.FitsImagePlugin'
+21901 INFO: Analyzing hidden import 'PIL.FliImagePlugin'
+21917 INFO: Analyzing hidden import 'PIL.FpxImagePlugin'
+21917 INFO: Analyzing hidden import 'PIL.FtexImagePlugin'
+21933 INFO: Analyzing hidden import 'PIL.GbrImagePlugin'
+21933 INFO: Analyzing hidden import 'PIL.GdImageFile'
+21933 INFO: Analyzing hidden import 'PIL.GribStubImagePlugin'
+21933 INFO: Analyzing hidden import 'PIL.Hdf5StubImagePlugin'
+21949 INFO: Analyzing hidden import 'PIL.IcnsImagePlugin'
+21981 INFO: Analyzing hidden import 'PIL.IcoImagePlugin'
+21997 INFO: Analyzing hidden import 'PIL.ImImagePlugin'
+22012 INFO: Analyzing hidden import 'PIL.ImageDraw'
+22048 INFO: Analyzing hidden import 'PIL.ImageEnhance'
+22065 INFO: Analyzing hidden import 'PIL.ImageGrab'
+22079 INFO: Analyzing hidden import 'PIL.ImageMorph'
+22094 INFO: Analyzing hidden import 'PIL.ImageTk'
+22102 INFO: Analyzing hidden import 'PIL.ImageTransform'
+22107 INFO: Analyzing hidden import 'PIL.ImtImagePlugin'
+22112 INFO: Analyzing hidden import 'PIL.IptcImagePlugin'
+22122 INFO: Analyzing hidden import 'PIL.McIdasImagePlugin'
+22125 INFO: Analyzing hidden import 'PIL.MicImagePlugin'
+22129 INFO: Analyzing hidden import 'PIL.MpegImagePlugin'
+22133 INFO: Analyzing hidden import 'PIL.MspImagePlugin'
+22137 INFO: Analyzing hidden import 'PIL.PSDraw'
+22145 INFO: Analyzing hidden import 'PIL.PalmImagePlugin'
+22152 INFO: Analyzing hidden import 'PIL.PcdImagePlugin'
+22152 INFO: Analyzing hidden import 'PIL.PcfFontFile'
+22168 INFO: Analyzing hidden import 'PIL.PdfImagePlugin'
+22216 INFO: Analyzing hidden import 'PIL.PixarImagePlugin'
+22216 INFO: Analyzing hidden import 'PIL.PsdImagePlugin'
+22237 INFO: Analyzing hidden import 'PIL.QoiImagePlugin'
+22248 INFO: Analyzing hidden import 'PIL.SgiImagePlugin'
+22255 INFO: Analyzing hidden import 'PIL.SpiderImagePlugin'
+22266 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+22269 INFO: Analyzing hidden import 'PIL.SunImagePlugin'
+22275 INFO: Analyzing hidden import 'PIL.TarIO'
+22278 INFO: Analyzing hidden import 'PIL.TgaImagePlugin'
+22288 INFO: Analyzing hidden import 'PIL.WalImageFile'
+22288 INFO: Analyzing hidden import 'PIL.WebPImagePlugin'
+22307 INFO: Analyzing hidden import 'PIL.WmfImagePlugin'
+22316 INFO: Analyzing hidden import 'PIL.XVThumbImagePlugin'
+22321 INFO: Analyzing hidden import 'PIL.XbmImagePlugin'
+22325 INFO: Analyzing hidden import 'PIL.XpmImagePlugin'
+22332 INFO: Analyzing hidden import 'PIL.__main__'
+22333 INFO: Analyzing hidden import 'PIL._tkinter_finder'
+22337 INFO: Analyzing hidden import 'PIL.report'
+22338 INFO: Analyzing hidden import 'lxml.ElementInclude'
+22346 INFO: Analyzing hidden import 'lxml._elementpath'
+22359 INFO: Analyzing hidden import 'lxml.builder'
+22370 INFO: Analyzing hidden import 'lxml.cssselect'
+22379 INFO: Analyzing hidden import 'lxml.doctestcompare'
+22474 INFO: Analyzing hidden import 'lxml.html'
+22550 INFO: Analyzing hidden import 'lxml.html.ElementSoup'
+22566 INFO: Analyzing hidden import 'lxml.html._diffcommand'
+22714 INFO: Analyzing hidden import 'lxml.html._html5builder'
+22720 INFO: Analyzing hidden import 'lxml.html.builder'
+22720 INFO: Analyzing hidden import 'lxml.html.clean'
+22720 INFO: Analyzing hidden import 'lxml.html.formfill'
+22743 INFO: Analyzing hidden import 'lxml.html.html5parser'
+22743 INFO: Analyzing hidden import 'lxml.html.usedoctest'
+22751 INFO: Analyzing hidden import 'lxml.includes'
+22751 INFO: Analyzing hidden import 'lxml.includes.extlibs'
+22751 INFO: Analyzing hidden import 'lxml.includes.libexslt'
+22751 INFO: Analyzing hidden import 'lxml.includes.libxml'
+22751 INFO: Analyzing hidden import 'lxml.includes.libxslt'
+22751 INFO: Analyzing hidden import 'lxml.isoschematron'
+22768 INFO: Processing standard module hook 'hook-lxml.isoschematron.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+22779 INFO: Analyzing hidden import 'lxml.objectify'
+22781 INFO: Analyzing hidden import 'lxml.pyclasslookup'
+22783 INFO: Analyzing hidden import 'lxml.sax'
+22799 INFO: Analyzing hidden import 'lxml.usedoctest'
+22802 INFO: Processing module hooks (post-graph stage)...
+22811 INFO: Processing standard module hook 'hook-lxml.objectify.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+22825 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks'
+22837 INFO: Performing binary vs. data reclassification (1160 entries)
+25648 INFO: Looking for ctypes DLLs
+25719 INFO: Analyzing run-time hooks ...
+25723 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+25729 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+25732 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+25737 INFO: Including run-time hook 'pyi_rth_pyproj.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+25739 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+25783 INFO: Creating base_library.zip...
+25804 INFO: Looking for dynamic libraries
+26546 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\numpy.libs', 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\shapely.libs', 'C:\\ProgramData\\anaconda3\\envs\\dgiwg\\Lib\\site-packages\\pyproj.libs']
+26546 INFO: Extra DLL search directories (PATH): []
+28318 INFO: Warnings written to C:\Users\Son\Documents\DGIWG\DGIWG_GeoPackage_Validator_v1.72\build\DGIWG_Validator\warn-DGIWG_Validator.txt
+28414 INFO: Graph cross-reference written to C:\Users\Son\Documents\DGIWG\DGIWG_GeoPackage_Validator_v1.72\build\DGIWG_Validator\xref-DGIWG_Validator.html
+28473 INFO: checking PYZ
+28473 INFO: Building PYZ because PYZ-00.toc is non existent
+28473 INFO: Building PYZ (ZlibArchive) C:\Users\Son\Documents\DGIWG\DGIWG_GeoPackage_Validator_v1.72\build\DGIWG_Validator\PYZ-00.pyz
+29156 INFO: Building PYZ (ZlibArchive) C:\Users\Son\Documents\DGIWG\DGIWG_GeoPackage_Validator_v1.72\build\DGIWG_Validator\PYZ-00.pyz completed successfully.
+29207 INFO: checking PKG
+29207 INFO: Building PKG because PKG-00.toc is non existent
+29207 INFO: Building PKG (CArchive) DGIWG_Validator_v1_72.pkg
+40462 INFO: Building PKG (CArchive) DGIWG_Validator_v1_72.pkg completed successfully.
+40492 INFO: Bootloader C:\ProgramData\anaconda3\envs\dgiwg\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\run.exe
+40492 INFO: checking EXE
+40492 INFO: Building EXE because EXE-00.toc is non existent
+40492 INFO: Building EXE from EXE-00.toc
+40493 INFO: Copying bootloader EXE to C:\Users\Son\Documents\DGIWG\DGIWG_GeoPackage_Validator_v1.72\dist\DGIWG_Validator_v1_72.exe
+40504 INFO: Copying icon to EXE
+40514 INFO: Copying 0 resources to EXE
+40514 INFO: Embedding manifest in EXE
+40519 INFO: Appending PKG archive to EXE
+40562 INFO: Fixing EXE headers
+40884 INFO: Building EXE from EXE-00.toc completed successfully.
+40911 INFO: Build complete! The results are available in: C:\Users\Son\Documents\DGIWG\DGIWG_GeoPackage_Validator_v1.72\dist
+  OK - dist\DGIWG_Validator_v1_72.exe created. 
+[6/6] Smoke-testing the exe (--version) ... 
+dgiwg_validator 1.72
+  exe size: 45234844 bytes 

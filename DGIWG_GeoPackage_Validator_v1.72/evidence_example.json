@@ -1,0 +1,45 @@
+{
+  "schema": "dgiwg-evidence/2",
+  "_comment": "Template for --evidence (validator v1.70). SPDX-License-Identifier: GPL-2.0-or-later. Copyright (c) 2026 Eui Soo SON. Evidence never overrides a native FAIL or ERROR. Replace every placeholder with a real value. Both the GeoPackage and retained suite artifact SHA-256 values are mandatory. For OGC_GPKG_1_4 and OGC_17_066R2 the artifact must be the TEAM Engine testng-results.xml or earl-results.rdf; it is machine-checked and a PASS entry is rejected if it records a failed test. DGIWG_DMF artifacts cannot be machine-checked and are recorded as attested.",
+  "evidence": [
+    {
+      "suite": "OGC_GPKG_1_4",
+      "req": [
+        1,
+        2
+      ],
+      "result": "PASS",
+      "reviewer": "QA reviewer name",
+      "date": "YYYY-MM-DD",
+      "reference": "TEAM Engine run identifier or URL",
+      "file": "example.gpkg",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "artifact": "earl-results.rdf",
+      "artifact_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "suite": "DGIWG_DMF",
+      "req": 18,
+      "result": "PASS",
+      "reviewer": "QA reviewer name",
+      "date": "YYYY-MM-DD",
+      "reference": "DGIWG DMF validation run identifier",
+      "file": "example.gpkg",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "artifact": "dmf-validation-report.xml",
+      "artifact_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "suite": "OGC_17_066R2",
+      "req": 33,
+      "result": "PASS",
+      "reviewer": "QA reviewer name",
+      "date": "YYYY-MM-DD",
+      "reference": "OGC 17-066r2 ATS run identifier",
+      "file": "example_dem.gpkg",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "artifact": "testng-results.xml",
+      "artifact_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}
